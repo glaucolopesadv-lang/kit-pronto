@@ -1,7 +1,7 @@
 {
- "versao": "2.23",
+ "versao": "2.24",
  "notas": [
-  "A caixinha \"✍️ Faltam dados do cliente — qualificação à mão\" agora só aparece em contratos, procurações e no termo de representação (não aparece mais em recibos)."
+  "Corrigido: o programa não abria quando o Mac criava um arquivo oculto (.DS_Store) dentro da pasta do programa."
  ],
  "arquivo": "kit-pronto-app.zip"
 }
