@@ -1,7 +1,7 @@
 {
- "versao": "2.24",
+ "versao": "2.25",
  "notas": [
-  "Corrigido: o programa não abria quando o Mac criava um arquivo oculto (.DS_Store) dentro da pasta do programa."
+  "Leitura de documentos: na identidade nova (o RG é o próprio CPF), o campo RG já vem desmarcado, com aviso, para não repetir o número."
  ],
  "arquivo": "kit-pronto-app.zip"
 }
